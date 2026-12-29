@@ -45,7 +45,7 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 ## 🧰 Toolbox
 
 **Cloud**<br>
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square)
 ![STACKIT](https://img.shields.io/badge/STACKIT-004E5A?style=flat-square)
 
 **Platform**<br>
@@ -82,6 +82,7 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claudecode&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Microsoft 365 Copilot](https://img.shields.io/badge/Microsoft%20365%20Copilot-0078D4?style=flat-square)
 
 **Editor and shell**<br>
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square)
