@@ -41,10 +41,6 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 - 📚 Reading, for example Terry Pratchett's *Discworld* novels
 - 📷 Now and then some photography
 
-## 📊 GitHub stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=dominik-ba&show_icons=true)
-
 ## 📫 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dominik%20Bartsch-0A66C2?style=flat-square)](https://www.linkedin.com/in/dominik-bartsch/)
