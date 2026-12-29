@@ -19,6 +19,13 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 | [helm-home-assistant](https://github.com/dominik-ba/helm-home-assistant) | Helm chart for Home Assistant |
 | [code-server-claude](https://github.com/dominik-ba/code-server-claude) | Claude Code in the browser, based on code-server |
 
+## 🚀 Latest releases
+
+<!-- releases:start -->
+- [helm-home-assistant v2.0.1](https://github.com/dominik-ba/helm-home-assistant/releases/tag/v2.0.1) (2026-12-29)
+- [helm-paperless-ngx v0.3.31](https://github.com/dominik-ba/helm-paperless-ngx/releases/tag/v0.3.31) (2026-12-15)
+<!-- releases:end -->
+
 ## 🧰 Toolbox
 
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
@@ -30,7 +37,13 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 
 ## 🎮 Away from the keyboard
 
-Gaming, reading, books in general, and now and then some photography 📷
+- 🗡️ Gaming, for example *The Legend of Zelda*
+- 📚 Reading, for example Terry Pratchett's *Discworld* novels
+- 📷 Now and then some photography
+
+## 📊 GitHub stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=dominik-ba&show_icons=true)
 
 ## 📫 Get in touch
 
