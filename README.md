@@ -34,7 +34,6 @@ Gaming, reading, books in general, and now and then some photography 📷
 
 ## 📫 Get in touch
 
-<!-- TODO: add LinkedIn badge once the profile URL is known -->
-Best way to reach me: LinkedIn.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dominik%20Bartsch-0A66C2?style=flat-square)](https://www.linkedin.com/in/dominik-bartsch/)
 
 <sub>Pronouns: he/him</sub>
