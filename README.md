@@ -32,6 +32,8 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 
 - 🗡️ Gaming, for example *The Legend of Zelda*
 - 📚 Reading, for example Terry Pratchett's *Discworld* novels
+- 🥾 Hiking, and camping with a van 🚐
+- 🎬 Watching films and series
 - 📷 Now and then some photography
 
 ## 📊 GitHub stats
