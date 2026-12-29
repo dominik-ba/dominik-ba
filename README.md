@@ -1,5 +1,7 @@
 # Hi, I'm Dominik 👋
 
+![Pronouns: he/him](https://img.shields.io/badge/pronouns-he%2Fhim-8A2BE2?style=flat-square)
+
 **Cloud Architect** working across projects, presales and partnerships, with a focus on **sovereign cloud** and **AI**.
 
 I care about *how* we use AI, not only *what* we can build with it: sustainably, responsibly and with a clear view of the ethical trade-offs.
@@ -26,16 +28,6 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 - [helm-paperless-ngx v0.3.31](https://github.com/dominik-ba/helm-paperless-ngx/releases/tag/v0.3.31) (2026-12-15)
 <!-- releases:end -->
 
-## 🧰 Toolbox
-
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
-
 ## 🎮 Away from the keyboard
 
 - 🗡️ Gaming, for example *The Legend of Zelda*
@@ -50,4 +42,37 @@ I care about *how* we use AI, not only *what* we can build with it: sustainably,
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Dominik%20Bartsch-0A66C2?style=flat-square)](https://www.linkedin.com/in/dominik-bartsch/)
 
-<sub>Pronouns: he/him</sub>
+## 🧰 Toolbox
+
+**Cloud**<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![STACKIT](https://img.shields.io/badge/STACKIT-004E5A?style=flat-square)
+
+**Platform**<br>
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![k3s](https://img.shields.io/badge/k3s-FFC61C?style=flat-square&logo=k3s&logoColor=black)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white)
+
+**Networking and identity**<br>
+![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=flat-square&logo=traefikproxy&logoColor=white)
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
+![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=flat-square&logo=caddy&logoColor=white)
+![Authelia](https://img.shields.io/badge/Authelia-113155?style=flat-square&logo=authelia&logoColor=white)
+
+**Observability**<br>
+![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Grafana Loki](https://img.shields.io/badge/Grafana%20Loki-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+**Code and automation**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square)
+
+**Home and creative**<br>
+![Home Assistant](https://img.shields.io/badge/Home%20Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white)
+![Paperless-ngx](https://img.shields.io/badge/Paperless--ngx-17541F?style=flat-square&logo=paperlessngx&logoColor=white)
+![OBS Studio](https://img.shields.io/badge/OBS%20Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white)
+![Stream Deck](https://img.shields.io/badge/Stream%20Deck-101010?style=flat-square&logo=elgato&logoColor=white)
